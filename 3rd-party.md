@@ -1,5 +1,5 @@
-CGM
-Red9
-dilloTools
-BroTools
-RapidRig
+* CGM
+* Red9
+* dilloTools
+* BroTools
+* RapidRig
