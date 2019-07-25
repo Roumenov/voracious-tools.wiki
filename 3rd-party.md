@@ -3,3 +3,4 @@
 * dilloTools
 * BroTools
 * RapidRig
+* Skinning Tools
