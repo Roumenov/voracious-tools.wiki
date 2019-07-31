@@ -1,1 +1,1 @@
-![](Wiki images/vo_maya_concept.jpg)
+![](Mindamap https://raw.githubusercontent.com/Roumenov/voracious-tools/dev/Wiki%20images/vo_maya_concept.jpg)
